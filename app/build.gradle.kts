@@ -22,8 +22,3 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
-}
-
-dependencies {
-    implementation("androidx.appcompat:appcompat:1.6.1")
-}
